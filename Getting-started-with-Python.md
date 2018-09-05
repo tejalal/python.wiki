@@ -22,9 +22,9 @@ You will see that cython, numpy, scipy, pandas, scikit-learn, matplotlib, pillow
 ### Install other libraries (through anaconda prompt)
 Upgrade pip(optional): python -m pip install – – upgrade pip
 
-- KERAS: pip install keras
-- TENSOR FLOW: pip install tensorflow
-- OPEN-CV: pip install opencv-python
+- KERAS: **pip install keras**
+- TENSOR FLOW: **pip install tensorflow**
+- OPEN-CV: **pip install opencv-python**
 
 ## Install python on Linux(Ubuntu)
 
