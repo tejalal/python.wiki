@@ -4,7 +4,7 @@ Python is a popular high level, interpreted, open source programming language.
 
 # Python Installation
 
-### Install Python using Anaconda on Windows
+## Install Python using Anaconda on Windows
 - Download the latest version of Anaconda from [here](https://www.anaconda.com/download/#windows). Go to download folder and run the downloaded file by double clicking on it, Leave all the settings as default and follow on screen instructions to install the Anaconda, You may skip the installation of VS Code at the end.
 - If the installation of Anaconda is successful, Congratulation you have successfully installed the Python and Jupyter notebook on windows.
 - Run Anaconda prompt (Type Anaconda in search box/start menu) and type **python – –version** on Anaconda prompt to check the version of the python installed.
@@ -24,7 +24,7 @@ Upgrade pip(optional): python -m pip install – – upgrade pip
 - TENSOR FLOW: pip install tensorflow
 - OPEN-CV: pip install opencv-python
 
-### Install python on Linux(Ubuntu)
+## Install python on Linux(Ubuntu)
 
 Following steps are required to install Python on Ubuntu OS using Anaconda.
 Note: You should have Ubuntu OS installed already.
