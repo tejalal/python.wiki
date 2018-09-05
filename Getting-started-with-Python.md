@@ -2,7 +2,7 @@
 - Its high-level built in data structures, combined with dynamic typing and dynamic binding, make it very attractive for Rapid Application Development.
 - Python's simple, easy to learn syntax emphasizes readability and therefore reduces the cost of program maintenance. 
 - Python supports modules and packages, which encourages program modularity and code reuse. 
-
+- Since there is no compilation step, the edit-test-debug cycle is incredibly fast.
 
 # Python Installation
 
