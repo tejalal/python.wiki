@@ -14,8 +14,8 @@
 ### Which libraries are already installed ??
 To see the list of packages/libraries which are already installed with anaconda you can run any of the below command in Anaconda prompt
 
-- pip freeze
-- conda list
+- **pip freeze**
+- **conda list**
 
 You will see that cython, numpy, scipy, pandas, scikit-learn, matplotlib, pillow,  etc. already installed.
 
