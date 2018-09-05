@@ -1,6 +1,8 @@
-# What is Python ?
+- Python is an interpreted, object-oriented, high-level programming language with dynamic semantics. 
+- Its high-level built in data structures, combined with dynamic typing and dynamic binding, make it very attractive for Rapid Application Development.
+- Python's simple, easy to learn syntax emphasizes readability and therefore reduces the cost of program maintenance. 
+- Python supports modules and packages, which encourages program modularity and code reuse. 
 
-Python is a popular high level, interpreted, open source programming language.
 
 # Python Installation
 
