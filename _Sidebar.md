@@ -1,3 +1,3 @@
-- [Link1](fasf)
-- [Link2](fasf)
-- [Link3](fasf)
+- [Getting started](https://github.com/tejalal/python/wiki/Getting-started-with-Python)
+- [Jupyter Introduction](https://github.com/tejalal/python/wiki/Introduction-to-Jupyter-Notebook)
+- 
